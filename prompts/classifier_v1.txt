@@ -1,0 +1,4 @@
+Classify the following customer support ticket into Billing, Technical, or Account.
+
+Ticket: {ticket}
+Category:
