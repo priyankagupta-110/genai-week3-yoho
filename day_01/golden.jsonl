@@ -1,0 +1,20 @@
+{"ticket": "I was charged twice this month", "expected": "Billing"}
+{"ticket": "App crashes immediately on login", "expected": "Technical"}
+{"ticket": "How do I change my email address?", "expected": "Account"}
+{"ticket": "I have not received my latest invoice", "expected": "Billing"}
+{"ticket": "Cannot upload PDF files to my workspace", "expected": "Technical"}
+{"ticket": "Please cancel my subscription and refund me", "expected": "Billing"}
+{"ticket": "Two-factor authentication code is not arriving", "expected": "Account"}
+{"ticket": "Page freezes when clicking export", "expected": "Technical"}
+{"ticket": "Update my company VAT number on receipts", "expected": "Billing"}
+{"ticket": "I want to delete my user profile permanently", "expected": "Account"}
+{"ticket": "API returns a 500 internal server error", "expected": "Technical"}
+{"ticket": "Why did my monthly plan price increase?", "expected": "Billing"}
+{"ticket": "Reset password link says expired", "expected": "Account"}
+{"ticket": "Dark mode toggle is broken on Safari", "expected": "Technical"}
+{"ticket": "Need a receipt for last Tuesday's payment", "expected": "Billing"}
+{"ticket": "Add a new team member to my organization", "expected": "Account"}
+{"ticket": "Notifications are delayed by 3 hours", "expected": "Technical"}
+{"ticket": "Switch my billing cycle from monthly to annual", "expected": "Billing"}
+{"ticket": "Change my account username", "expected": "Account"}
+{"ticket": "Search bar returns blank screen", "expected": "Technical"}
