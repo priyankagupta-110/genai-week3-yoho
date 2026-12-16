@@ -1,0 +1,11 @@
+Role: You are a customer support ticket classifier.
+Task: Classify the ticket into exactly one of these categories: Billing, Technical, Account.
+Constraints: Output ONLY the single category word. Do not include explanations or punctuation.
+
+Examples:
+Ticket: My card was charged twice -> Billing
+Ticket: The website shows a 404 error -> Technical
+Ticket: I forgot my password -> Account
+
+Ticket: {ticket}
+Category:
