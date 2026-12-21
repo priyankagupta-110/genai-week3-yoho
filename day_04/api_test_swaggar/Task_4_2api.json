@@ -1,0 +1,4 @@
+{
+  "answer": "Here are all the orders placed by customer 2:\n\n- **Order ID 108**\n  - **Date:** 2026-12-20\n  - **Status:** Pending\n  - **Total Amount:** 1100\n\n- **Order ID 107**\n  - **Date:** 2026-12-14\n  - **Status:** Shipped\n  - **Total Amount:** 5400\n\n- **Order ID 106**\n  - **Date:** 2026-11-20\n  - **Status:** Cancelled\n  - **Total Amount:** 750\n\n- **Order ID 105**\n  - **Date:** 2026-11-05\n  - **Status:** Delivered\n  - **Total Amount:** 3200",
+  "sources": []
+}

@@ -1,0 +1,13 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+pymupdf
+python-docx
+chromadb
+google-genai
+requests
+urllib3
+psycopg2-binary
